@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<bookstore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="num4.xsd">
+    
+    <book isbn="ISBN-978-01">
+        <title>XML Masterclass</title>
+        <author title="mr" phone="9841000000" email="john@example.com">
+            <fullName>
+                <firstName>John</firstName>
+                <middleName>Bahadur</middleName>
+                <lastName>Doe</lastName>
+            </fullName>
+        </author>
+        <author phone="9800000000" email="jane@example.com">
+            <fullName>
+                <firstName>Ram</firstName>
+                <lastName>Ale</lastName>
+            </fullName>
+        </author>
+        <pageNo>450</pageNo>
+        <price currency="NPR">550.00</price>
+    </book>
+
+</bookstore>

@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<hospital xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="hospital.xsd">
+
+    <patient>
+        <name>
+            <first>Ram</first>
+            <middle>Kumar</middle>
+            <last>Thapa</last>
+        </name>
+        <patient_number>12345</patient_number>
+        <doctor_name>Dr. Sharma</doctor_name>
+
+        <diseases>
+            <disease>Fever</disease>
+            <disease>Cold</disease>
+        </diseases>
+
+        <consultation_charge>1500</consultation_charge>
+
+        <lab_tests>
+            <test>Blood Test</test>
+            <test>X-Ray</test>
+        </lab_tests>
+    </patient>
+
+    <patient>
+        <name>
+            <first>Sita</first>
+            <last>Magar</last>
+        </name>
+        <patient_number>54321</patient_number>
+        <doctor_name>Dr. Koirala</doctor_name>
+
+        <diseases>
+            <disease>Diabetes</disease>
+        </diseases>
+
+        <consultation_charge>2000</consultation_charge>
+
+        <lab_tests>
+            <test>Urine Test</test>
+            <test>CT Scan</test>
+        </lab_tests>
+    </patient>
+
+</hospital>

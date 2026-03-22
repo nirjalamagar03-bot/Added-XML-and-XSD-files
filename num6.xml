@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<university xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+            xsi:noNamespaceSchemaLocation="num6.xsd">
+    
+    <school schoolId="S001">
+        <schoolName>School of IT</schoolName>
+        <location>Building A, Level 4</location>
+        
+        <staffList>
+            <staff staffId="ST101">
+                <staffName>Nirjala Ale </staffName>
+                <title>Senior Lecturer</title>
+                <category>academic</category>
+                <address>
+                    <street>123 Silicon Way</street>
+                    <suburb>Techville</suburb>
+                    <postcode>2000</postcode>
+                </address>
+            </staff>
+        </staffList>
+
+        <subjectList>
+            <subject subjectCode="CS101">
+                <subjectName>Intro to XML</subjectName>
+                <description>Learning structured data.</description>
+                <capacity>50</capacity>
+                <taughtBy>ST101</taughtBy>
+            </subject>
+        </subjectList>
+    </school>
+</university>

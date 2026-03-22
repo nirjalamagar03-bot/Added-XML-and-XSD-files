@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+<course_data>
+    <category name="Algo">
+        <item color="green">Greedy Algo</item>
+        <item color="red">Randomized Algo</item>
+        <item color="blue">Searching Algo</item>
+        <item color="orange">Sorting Algo</item>
+    </category>
+    <category name="Data Structures">
+        <item color="green">Array</item>
+        <item color="red">Stack</item>
+        <item color="blue">Queue</item>
+        <item color="orange">Linked List</item>
+    </category>
+    </course_data>

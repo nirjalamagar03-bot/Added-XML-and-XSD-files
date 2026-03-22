@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE course_data [
+<!ELEMENT course_data (category)+>
+<!ELEMENT category (item)+>
+<!ATTLIST category name CDATA #REQUIRED>
+<!ELEMENT item (#PCDATA)>
+<!ATTLIST item color CDATA #REQUIRED>
+]>
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+<course_data>
+  <category name="Algo">
+    <item color="green">Greedy Algo</item>
+    <item color="red">Randomized Algo</item>
+    <item color="blue">Searching Algo</item>
+    <item color="orange">Sorting Algo</item>
+  </category>
+  <category name="Data Structures">
+    <item color="green">Array</item>
+    <item color="red">Stack</item>
+    <item color="blue">Queue</item>
+    <item color="orange">Linked List</item>
+  </category>
+  <category name="Web Technology">
+    <item color="green">HTML</item>
+    <item color="red">CSS</item>
+    <item color="blue">Java Script</item>
+    <item color="orange">Php</item>
+  </category>
+  <category name="Languages">
+    <item color="green">C/C++</item>
+    <item color="red">Java</item>
+    <item color="blue">Python</item>
+    <item color="orange">Ruby</item>
+  </category>
+  <category name="DBMS">
+    <item color="green">Basics</item>
+    <item color="red">ER Diagram</item>
+    <item color="blue">Normalization</item>
+    <item color="orange">Transaction Concepts</item>
+  </category>
+</course_data>

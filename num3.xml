@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<playlist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="num3.xsd">
+    <song>
+        <name>Bohemian Rhapsody</name>
+        <singer>Freddie Mercury</singer>
+        <composedBy>Freddie Mercury</composedBy>
+        <length>5:55</length>
+    </song>
+
+    <song>
+        <name>Blinding Lights</name>
+        <singer>The Weeknd</singer>
+        <composedBy>Max Martin, Oscar Holter</composedBy>
+        <length>3:20</length>
+    </song>
+
+    <song>
+        <name>Resham Filili</name>
+        <singer>Kali Prasad Baskota</singer>
+        <composedBy>Kali Prasad Baskota</composedBy>
+        <length>4:25</length>
+    </song>
+
+    <song>
+        <name>Shape of You</name>
+        <singer>Ed Sheeran</singer>
+        <composedBy>Steve Mac, Johnny McDaid</composedBy>
+        <length>3:53</length>
+    </song>
+</playlist>

@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<library xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="num1.xsd">
+    <book>
+        <title>The Great Gatsby</title>
+        <author>F. Scott Fitzgerald</author>
+        <isbn>978-0743273565</isbn>
+        <publisher>Scribner</publisher>
+        <edition>Reissue Edition</edition>
+        <price currency="USD">15.99</price>
+    </book>
+    
+    <book>
+        <title>Atomic Habits</title>
+        <author>James Clear</author>
+        <isbn>978-0735211292</isbn>
+        <publisher>Avery</publisher>
+        <edition>1st Edition</edition>
+        <price currency="USD">27.00</price>
+    </book>
+</library>

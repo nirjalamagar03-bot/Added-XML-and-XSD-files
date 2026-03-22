@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<movies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="num7.xsd">
+    <Movie id="m001">
+        <title>Inception</title>
+        <year>2010</year>
+        <_director name="Christopher Nolan">C. Nolan</_director>
+        <comment lang="en">Mind-bending masterpiece.</comment>
+        <newcomment>Visuals are still incredible in 2026.</newcomment>
+    </Movie>
+    <Movie id="m002">
+        <title>The Matrix</title>
+        <year>1999</year>
+        <_director name="Lana Wachowski">The Wachowskis</_director>
+        <newcomment>A classic of the cyberpunk genre.</newcomment>
+    </Movie>
+</movies>

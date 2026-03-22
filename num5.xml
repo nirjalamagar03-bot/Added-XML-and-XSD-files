@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<studentRecords xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="num5.xsd">
+    
+    <student rollno="S101">
+        <name>
+            <firstName>Anil</firstName>
+            <middleName>Kumar</middleName>
+            <lastName>Adhikari</lastName>
+        </name>
+        <email>anil.kumar@gmail.com</email>
+        <phone>9841234567</phone>
+        <address type="permanent">New Baneshwor, Kathmandu</address>
+        <address type="temporary">Kupandole, Lalitpur</address>
+        <dob type="BS">2058-05-20</dob>
+    </student>
+
+    <student rollno="S102">
+        <name>
+            <firstName>Sita</firstName>
+            <lastName>Thapa</lastName>
+        </name>
+        <email>sita.thapa@outlook.com</email>
+        <phone>9771122334</phone>
+        <address type="permanent">Lakeside, Pokhara</address>
+        <dob type="AD">2001-12-10</dob>
+    </student>
+    
+</studentRecords>

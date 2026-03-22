@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<bookstore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+           xsi:noNamespaceSchemaLocation="books.xsd">
+    
+    <book isbn="978-3-16-148410-0">
+        <title>The Great Adventure</title>
+        <author title="mr" phone="9841234567" email="john@example.com">
+            <firstname>John</firstname>
+            <middlename>Quincy</middlename>
+            <lastname>Doe</lastname>
+        </author>
+        <author phone="9800000000" email="jane@example.com">
+            <firstname>Jane</firstname>
+            <lastname>Smith</lastname>
+        </author>
+        <page_no>350</page_no>
+        <price currency="NPR">550.00</price>
+    </book>
+
+    <book isbn="978-0-545-01022-1">
+        <title>Coding for Beginners</title>
+        <author title="mrs" phone="9851012345" email="sarah@web.com">
+            <firstname>Sarah</firstname>
+            <middlename>Marie</middlename>
+            <lastname>Lovelace</lastname>
+        </author>
+        <page_no>120</page_no>
+        <price currency="USD">45.50</price>
+    </book>
+</bookstore>

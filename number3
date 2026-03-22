@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<music_library>
+    <song id="101">
+        <name>Bohemian Rhapsody</name>
+        <singer>Queen</singer>
+        <composed_by>Freddie Mercury</composed_by>
+        <length>5:55</length>
+    </song>
+
+    <song id="102">
+        <name>White Ferrari</name>
+        <singer>The Weeknd</singer>
+        <composed_by>Abel Tesfaye, Max Martin, Oscar Holter</composed_by>
+        <length>4:08</length>
+    </song>
+
+    <song id="103">
+        <name>Who Knows</name>
+        <singer>Daniel Caesar</singer>
+        <composed_by>Adele Adkins, Dan Wilson</composed_by>
+        <length>3:46</length>
+    </song>
+
+    <song id="104">
+        <name>Shape of You</name>
+        <singer>Ed Sheeran</singer>
+        <composed_by>Ed Sheeran, Steve Mac, Johnny McDaid</composed_by>
+        <length>3:53</length>
+    </song>
+</music_library>
